@@ -1,52 +1,62 @@
 <!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8"/>
-    <meta
+    <head>
+        <meta charset="UTF-8" />
+        <meta
             content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0"
             name="viewport"
-    />
-    <meta content="ie=edge" http-equiv="X-UA-Compatible"/>
-    <title>Document</title>
-</head>
-<body>
-<h1>YouTube Search</h1>
-<form action="#">
-    <div>
-        <label for="query">Search</label>
-        <input id="query" name="search_query" placeholder="Search..." type="text"/>
-    </div>
-    <div>
-        <label for="agree">Согласен с обработкой данных</label>
-        <input checked id="agree" name="agree" type="checkbox"/>
-    </div>
-    <div>
-        <input id="all" name="search" type="radio" value="all"/>
-        <label for="all">Поиск повсюду</label>
-    </div>
-    <div>
-        <input id="youtube" name="search" type="radio" value="youtube"/>
-        <label for="youtube">Поиск на YouTube</label>
-    </div>
-    <div>
-        <label for="topic">Тематика</label>
-        <select id="topic" name="topic">
-            <option value="1">Все</option>
-            <optgroup label="Популярные">
-                <option value="2">Животные</option>
-                <option selected value="3">Разработка</option>
-            </optgroup>
-        </select>
-    </div>
-    <div>
-        <label for="volume">Громкость</label>
-        <input id="volume" max="10" min="0" name="volume" step="2" type="range">
-    </div>
-    <div>
-        <label for="grade">Оценка</label>
-        <input id="grade" max="5" min="1" name="grade" step="1" type="number">
-    </div>
-    <button>Go</button>
-</form>
-</body>
+        />
+        <meta content="ie=edge" http-equiv="X-UA-Compatible" />
+        <title>Document</title>
+    </head>
+    <body>
+        <h1>YouTube Search</h1>
+        <form action="#">
+            <div>
+                <label for="query">Search</label>
+                <input id="query" name="search_query" placeholder="Search..." type="text" />
+            </div>
+            <div>
+                <label for="agree">Согласен с обработкой данных</label>
+                <input checked id="agree" name="agree" type="checkbox" />
+            </div>
+            <div>
+                <input id="all" name="search" type="radio" value="all" />
+                <label for="all">Поиск повсюду</label>
+            </div>
+            <div>
+                <input id="youtube" name="search" type="radio" value="youtube" />
+                <label for="youtube">Поиск на YouTube</label>
+            </div>
+            <div>
+                <label for="topic">Тематика</label>
+                <select id="topic" name="topic">
+                    <option value="1">Все</option>
+                    <optgroup label="Популярные">
+                        <option value="2">Животные</option>
+                        <option selected value="3">Разработка</option>
+                    </optgroup>
+                </select>
+            </div>
+            <div>
+                <label for="volume">Громкость</label>
+                <input id="volume" max="10" min="0" name="volume" step="2" type="range" />
+            </div>
+            <div>
+                <label for="grade">Оценка</label>
+                <input id="grade" max="5" min="1" name="grade" step="1" type="number" />
+            </div>
+            <div>
+                <label for="text">Комментарий</label>
+                <textarea
+                    cols="100"
+                    id="text"
+                    name="text"
+                    placeholder="Введите текст"
+                    rows="10"
+                ></textarea>
+            </div>
+            <button>Go</button>
+        </form>
+    </body>
 </html>
