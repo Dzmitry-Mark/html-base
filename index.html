@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="ru">
     <head>
         <meta charset="UTF-8" />
         <meta
@@ -7,65 +7,44 @@
             name="viewport"
         />
         <meta content="ie=edge" http-equiv="X-UA-Compatible" />
-        <title>Document</title>
+        <title>Форма контактов</title>
     </head>
     <body>
-        <h1>YouTube Search</h1>
-        <form action="#">
-            <div>
-                <label for="query">Search</label>
-                <input
-                    id="query"
-                    maxlength="20"
-                    minlength="3"
-                    name="search_query"
-                    pattern="\d+"
-                    placeholder="Search..."
-                    title="Only numbers"
-                    type="text"
-                />
-            </div>
-            <div>
-                <label for="agree">Согласен с обработкой данных</label>
-                <input checked id="agree" name="agree" type="checkbox" />
-            </div>
-            <div>
-                <input id="all" name="search" type="radio" value="all" />
-                <label for="all">Поиск повсюду</label>
-            </div>
-            <div>
-                <input id="youtube" name="search" type="radio" value="youtube" />
-                <label for="youtube">Поиск на YouTube</label>
-            </div>
-            <div>
-                <label for="topic">Тематика</label>
-                <select id="topic" name="topic">
-                    <option value="1">Все</option>
-                    <optgroup label="Популярные">
-                        <option value="2">Животные</option>
-                        <option selected value="3">Разработка</option>
-                    </optgroup>
-                </select>
-            </div>
-            <div>
-                <label for="volume">Громкость</label>
-                <input id="volume" max="10" min="0" name="volume" step="2" type="range" />
-            </div>
-            <div>
-                <label for="grade">Оценка</label>
-                <input id="grade" max="5" min="1" name="grade" step="1" type="number" />
-            </div>
-            <div>
-                <label for="text">Комментарий</label>
-                <textarea
-                    cols="100"
-                    id="text"
-                    name="text"
-                    placeholder="Введите текст"
-                    rows="10"
-                ></textarea>
-            </div>
-            <button>Go</button>
-        </form>
+        <main>
+            <h1>Свяжитесь со мной</h1>
+            <form action="#">
+                <div>
+                    <label for="email">E-mail*</label>
+                    <input
+                        id="email"
+                        name="email"
+                        placeholder="Введите E-mail"
+                        required
+                        type="email"
+                    />
+                </div>
+                <div>
+                    <label for="telegram">Telegram</label>
+                    <input
+                        id="telegram"
+                        name="telegram"
+                        placeholder="Введите Telegram"
+                        type="text"
+                    />
+                </div>
+                <div>
+                    <label for="topic">Тема*</label>
+                    <select id="topic" name="topic" required>
+                        <option selected value="courses">Приобретение курсов</option>
+                        <option value="feedback">Обратная связь</option>
+                    </select>
+                </div>
+                <div>
+                    <label for="comment">Комментарий</label>
+                    <textarea cols="30" id="comment" name="comment" rows="10"></textarea>
+                </div>
+                <button>Отправить</button>
+            </form>
+        </main>
     </body>
 </html>
