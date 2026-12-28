@@ -14,7 +14,16 @@
         <form action="#">
             <div>
                 <label for="query">Search</label>
-                <input id="query" name="search_query" placeholder="Search..." type="text" />
+                <input
+                    id="query"
+                    maxlength="20"
+                    minlength="3"
+                    name="search_query"
+                    pattern="\d+"
+                    placeholder="Search..."
+                    title="Only numbers"
+                    type="text"
+                />
             </div>
             <div>
                 <label for="agree">Согласен с обработкой данных</label>
