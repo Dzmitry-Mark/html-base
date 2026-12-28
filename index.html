@@ -1,17 +1,43 @@
 <!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0"
-          name="viewport">
-    <meta content="ie=edge" http-equiv="X-UA-Compatible">
+    <meta charset="UTF-8"/>
+    <meta
+            content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0"
+            name="viewport"
+    />
+    <meta content="ie=edge" http-equiv="X-UA-Compatible"/>
     <title>Document</title>
 </head>
 <body>
 <h1>YouTube Search</h1>
-<form action="https://www.youtube.com/results">
-    <label for="query">Search</label>
-    <input id="query" name="search_query" placeholder="Search..." type="text">
+<form action="#">
+    <div>
+        <label for="query">Search</label>
+        <input id="query" name="search_query" placeholder="Search..." type="text"/>
+    </div>
+    <div>
+        <label for="agree">Согласен с обработкой данных</label>
+        <input checked id="agree" name="agree" type="checkbox"/>
+    </div>
+    <div>
+        <input id="all" name="search" type="radio" value="all"/>
+        <label for="all">Поиск повсюду</label>
+    </div>
+    <div>
+        <input id="youtube" name="search" type="radio" value="youtube"/>
+        <label for="youtube">Поиск на YouTube</label>
+    </div>
+    <div>
+        <label for="topic">Тематика</label>
+        <select id="topic" name="topic">
+            <option value="1">Все</option>
+            <optgroup label="Популярные">
+                <option value="2">Животные</option>
+                <option selected value="3">Разработка</option>
+            </optgroup>
+        </select>
+    </div>
     <button>Go</button>
 </form>
 </body>
