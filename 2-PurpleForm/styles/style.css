@@ -4,9 +4,14 @@ main {
 
 h1 {
     color: #fafafa;
+    font-size: 36px;
+    font-weight: 700;
+    font-family: 'Andale Mono', sans-serif;
 }
 
-input, textarea, select {
+input,
+textarea,
+select {
     background-color: #2e2d3d;
     color: #fafafa;
 }
