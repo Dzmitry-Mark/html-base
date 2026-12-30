@@ -16,6 +16,10 @@ select {
     color: #fafafa;
 }
 
+input[type='email'] {
+    background: red;
+}
+
 label {
     color: #afb2bf;
 }
