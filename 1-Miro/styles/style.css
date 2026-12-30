@@ -1,0 +1,16 @@
+* {
+    font-weight: 400;
+    font-family: 'Roboto', sans-serif;
+}
+
+#heroButton {
+    font-size: 18px;
+    color: #ffffff;
+    background-color: #4262ff;
+}
+
+.link {
+    font-size: 18px;
+    color: #4262ff;
+    text-decoration: underline;
+}

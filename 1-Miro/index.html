@@ -7,6 +7,7 @@
             name="viewport"
         />
         <meta content="ie=edge" http-equiv="X-UA-Compatible" />
+        <link href="styles/style.css" rel="stylesheet" />
         <title>Miro</title>
     </head>
     <body>
@@ -28,6 +29,11 @@
                     Интерактивная онлайн-доска для совместной работы команд — в любое время, в любом
                     месте.
                 </p>
+                <form action="/register" method="post">
+                    <label for="email"></label>
+                    <input id="email" name="email" type="email" />
+                    <button id="heroButton">Начать бесплатно</button>
+                </form>
                 <img alt="Изображение экрана работы Miro" src="images/header.png" />
             </section>
             <section>
@@ -37,7 +43,7 @@
                     общаться, сотрудничать и совместно заниматься творчеством в одном пространстве,
                     из любой точки мира.
                 </p>
-                <a href="#">Узнать больше</a>
+                <a class="link" href="#">Узнать больше</a>
                 <img alt="Работа в Miro с мобильных устройств" src="images/section1.png" />
             </section>
             <section>
@@ -48,7 +54,7 @@
                     созваниваетесь в Zoom, Miro предлагает более 100 интеграций с уже известными и
                     полюбившимися вам инструментами.
                 </p>
-                <a href="#">Узнать больше</a>
+                <a class="link" href="#">Узнать больше</a>
             </section>
         </main>
         <footer>
